@@ -1,0 +1,16 @@
+1,Alpha (Basic),1,1,2,100,0,A sticky clump of crude oil residue found on the shore.
+2,Beta (Basic),1,1,2,100,0,A rusted tin can with sharp edges dangerous to small fish.
+3,Gamma (Basic),1,1,2,100,0,A discarded cigarette butt leaching toxins into the water.
+4,Delta (Easy),2,1,3,150,1,A drifting plastic bag that looks like a tasty jellyfish to turtles.
+5,Epsilon (Easy),2,1,3,150,1,A plastic six-pack ring that entangles marine life.
+6,Zeta (Easy),2,1,3,150,1,A disposable plastic water bottle that takes 450 years to decompose.
+7,Eta (Easy),2,1,3,150,1,A lost fishing hook snagged on a delicate coral reef.
+8,Theta (Easy),2,1,3,150,1,A styrofoam cup slowly breaking down into dangerous microplastics.
+9,Iota (Med),3,2,4,300,1,Agricultural runoff causing harmful algae blooms that block sunlight.
+10,Kappa (Med),3,2,4,300,1,Industrial mercury waste poisoning the food chain.
+11,Lambda (Med),3,2,4,300,1,Untreated sewage clouding the coastal waters and spreading disease.
+12,Mu (Med),3,2,4,300,1,Fertilizer overflow depleting oxygen and creating dead zones.
+13,Nu (Hard),4,2,6,500,1,A massive ghost net drifting through the sea trapping whales.
+14,Xi (Hard),4,2,6,500,1,An expanding oil slick covering the surface and coating seabirds.
+15,Omega (Advanced),5,3,8,1000,1,The specter of Ocean Acidification that dissolves sea shells.
+16,The Climate Colossus (BOSS),6,1,20,2000,0,The embodiment of rising global temperatures and melting ice caps.
